@@ -21,6 +21,53 @@ This script uses the official Anthropic Python SDK (instead of raw HTTP) and dem
 
 Run it and type messages to see how they get classified in real time.
 
+## Getting started from scratch
+
+If you've never written code before, don't worry — follow these steps in order and you'll be up and running in about 10 minutes.
+
+### 1. Download a code editor (IDE)
+
+You need a code editor to open and edit the files. Download one of these (both are free):
+
+- **[VS Code](https://code.visualstudio.com/)** — the most popular editor. Lightweight, lots of extensions, great for beginners.
+- **[Cursor](https://www.cursor.com/)** — based on VS Code but has built-in AI features. Good if you want AI assistance while coding.
+
+Download the one you prefer, open the installer, and follow the prompts. Both work on Mac, Windows, and Linux.
+
+### 2. Download the project files
+
+If the files have been shared with you as a `.zip`:
+
+1. Download the `.zip` file
+2. Unzip it (double-click on Mac, or right-click > "Extract All" on Windows)
+3. Remember where you saved the unzipped folder
+
+If the files are on GitHub:
+
+1. Go to the repository page
+2. Click the green **Code** button
+3. Click **Download ZIP**
+4. Unzip the downloaded file
+
+> You're also welcome to clone the repo using SSH/Git if you're comfortable with that, but it's a bit more advanced and not required for this demo.
+
+### 3. Open the project in your editor
+
+1. Open VS Code (or Cursor)
+2. Go to **File > Open Folder...** (on Mac: **File > Open...**)
+3. Navigate to the unzipped `AI-Demo` folder and select it
+4. Click **Open**
+
+You should now see all the project files (`demo.py`, `classifier.py`, etc.) in the sidebar on the left.
+
+### 4. Open the terminal inside your editor
+
+You'll need a terminal to run commands. Instead of using a separate app, you can open one right inside your editor:
+
+- **VS Code / Cursor**: Go to **Terminal > New Terminal** from the menu bar (or press `` Ctrl+` `` on Windows / `` Cmd+` `` on Mac)
+
+A terminal panel will appear at the bottom of the window. It will already be pointed at your project folder, so you're ready to go.
+
 ## Setup
 
 ### 1. Install Python
